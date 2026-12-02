@@ -20,7 +20,7 @@ spec:
       containers:
         - name: ldw-new-api
           # 填写生产镜像地址，发布时由 Jenkins 替换为实际 tag
-          image: stgharbor.liangdawang.com:1180/stg/ldw-new-api:latest
+          image: uat-harbor.liangdawang.com/prod/ldw-new-api:latest
           ports:
             - containerPort: 3000
           resources:
