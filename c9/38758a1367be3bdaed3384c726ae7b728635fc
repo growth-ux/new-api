@@ -1,0 +1,35 @@
+aliyun_env/prod.yaml
+  s_20b41ae049aca5::t_3a0c16bbaa9aef 23
+  h_f75b2dd43abf29 26-39,48,57
+aliyun_env/online/prod.yaml
+  h_f75b2dd43abf29 27-40
+aliyun_env/online/stg.yaml
+  h_f75b2dd43abf29 26-39
+aliyun_env/stg.yaml
+  h_f75b2dd43abf29 26-39
+xc_env/prod.yaml
+  h_f75b2dd43abf29 26-39
+xc_env/stg.yaml
+  h_f75b2dd43abf29 27-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c938758a1367be3bdaed3384c726ae7b728635fc",
+  "prompts": {},
+  "humans": {
+    "h_f75b2dd43abf29": {
+      "author": "weiyu.1024 <1360055716@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_20b41ae049aca5": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1796182103290",
+        "model": "unknown"
+      },
+      "human_author": "weiyu.1024 <1360055716@qq.com>"
+    }
+  }
+}
