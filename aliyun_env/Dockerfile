@@ -12,7 +12,8 @@ RUN go build -mod=readonly -ldflags "-s -w" -o new-api
 
 
 FROM stgharbor.liangdawang.com:1180/library/alpine:3.20
-RUN apk add --no-cache bash
+# 这里得重新打, 没有公网环境
+# RUN apk add --no-cache bash
 COPY --from=builder2 /build/new-api /
 WORKDIR /data
 ENTRYPOINT ["/new-api"]
