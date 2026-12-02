@@ -24,6 +24,20 @@ spec:
           image: uat-harbor.liangdawang.com/prod/ldw-new-api:latest
           ports:
             - containerPort: 3000
+          resources:
+            requests:
+              cpu: 500m
+              memory: 1Gi
+            limits:
+              cpu: "2"
+              memory: 2Gi
+          env:
+            # Go 默认按节点核数设置 GOMAXPROCS，需与 CPU limit 对齐，避免 CFS 限流导致流式响应卡顿
+            - name: GOMAXPROCS
+              value: "2"
+            # 软内存上限（limit 的 ~90%），让 GC 提前回收，降低 OOMKill 风险
+            - name: GOMEMLIMIT
+              value: 1800MiB
           envFrom:
             - secretRef:
                 name: ldw-new-api-secret
