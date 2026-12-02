@@ -1,0 +1,16 @@
+aliyun_env/stg.yaml
+  h_f75b2dd43abf29 9
+aliyun_env/prod.yaml
+  h_f75b2dd43abf29 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "453f7cce17ff5f86154fc8798b6f771cb6cb2b6a",
+  "prompts": {},
+  "humans": {
+    "h_f75b2dd43abf29": {
+      "author": "weiyu.1024 <1360055716@qq.com>"
+    }
+  }
+}
